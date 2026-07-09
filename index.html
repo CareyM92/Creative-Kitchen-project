@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Baking with a Twist👩🏼‍🍳🥯</title>
+    <style>
+      body {
+        transition: background 0.3s ease, color 0.3s ease;
+        background: linear-gradient(to right, #f8f4fc, #fff0f6);
+        color: #333;
+        font-family: Arial, sans-serif;
+      }
+
+      h1 {
+        text-align: center;
+        color: rgb(86, 4, 71);
+        font-size: 50px;
+        font-family: Georgia;
+        font-weight: bold;
+      }
+
+      h2 {
+        text-align: center;
+        color: #52034dff;
+        font-size: 27px;
+      }
+
+      p {
+        font-size: 20px;
+        line-height: 1.6;
+        color: #8c4e70ff;
+        padding: 20px 20px;
+        margin: 0px auto;
+        text-align: left;
+        max-width: 800px;
+      }
+
+      .intro {
+        text-align: center;
+      }
+
+      .learnMore {
+        color: rgb(86, 4, 71);
+        font-size: 20px;
+      }
+      .learnMore:hover {
+        color: rgba(165, 27, 91, 1);
+        text-decoration: underline;
+      }
+
+      button {
+        margin: 20px auto;
+        font-size: 18px;
+        border-radius: 10px;
+        background-color: #a259c2;
+        color: #fff;
+        border: none;
+        padding: 5px 8px;
+        cursor: pointer;
+        align-items: center;
+        display: block;
+        transition: 150ms ease-in-out;
+      }
+
+      button:hover {
+        background-color: #6d4c9c;
+        color: #fff;
+      }
+
+      .coded {
+        text-align: center;
+        font-family: Arial, sans-serif;
+        font-size: 20px;
+        color: #52034dff;
+        margin-top: 40px;
+      }
+
+      .coder-name {
+        font-weight: bold;
+        color: #47044cff;
+      }
+
+      a {
+        text-decoration: none;
+      }
+
+      .signUp {
+        background-color: #af4cadff;
+        color: white;
+        padding: 15px 25px;
+        font-size: 30px;
+        border: none;
+        border-radius: 20px;
+        cursor: pointer;
+        transition: all 0.3s ease-in-out;
+        display: block;
+        margin: 20px auto;
+      }
+
+      .signUp:hover {
+        background-color: #c426c2ff;
+        color: rgb(86, 4, 71);
+        box-shadow: 0 0 15px 5px rgba(138, 43, 226, 0.6);
+      }
+
+      .container {
+        max-width: 900px;
+        width: 100%;
+        margin: 0 auto;
+        padding: 20px;
+        text-align: center;
+        background-color: rgb(255, 192, 222);
+        border-radius: 20px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      }
+
+      img {
+        width: 100%;
+        height: auto;
+        border-radius: 20px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        display: block;
+        margin: 0 auto;
+      }
+
+      .firstPicture {
+        max-width: 90%;
+        margin: 0 auto;
+        border-radius: 20px;
+        transition: transform 0.3s ease-in-out;
+        filter: opacity(100%) drop-shadow(0 0 10px #a259c2);
+      }
+
+      .firstPicture:hover {
+        transform: scale(1.2);
+        filter: opacity(90%) drop-shadow(0 0 15px rgba(138, 43, 226, 0.6));
+      }
+
+      .image-gallery {
+        display: grid;
+        max-width: 90%;
+        margin: 20px auto;
+        grid-template-columns: repeat(5, 1fr);
+        grid-gap: 10px;
+        padding-top: 10px;
+      }
+
+      .image-gallery img {
+        width: 100%;
+        border-radius: 20px;
+      }
+
+      .image-gallery img:hover {
+        transform: scale(2);
+        box-shadow: 0 0 15px 5px rgba(138, 43, 226, 0.6);
+      }
+
+      .dark {
+        background: #160329ff;
+        background: linear-gradient(
+          nulldeg,
+          rgba(48, 3, 85, 1) 0%,
+          rgba(12, 5, 41, 1) 100%
+        );
+        color: white;
+      }
+
+      .dark .container {
+        background: rgba(117, 10, 120, 0.1);
+      }
+
+      .dark a {
+        color: rgb(248, 247, 248);
+      }
+
+      .dark h1,
+      .dark h2 {
+        color: rgb(255, 192, 222);
+      }
+      .dark p {
+        color: #ddd;
+      }
+      .dark .signUp {
+        background-color: rgba(246, 152, 198, 1);
+        color: rgb(86, 4, 71);
+      }
+      .dark .signUp:hover {
+        background-color: #af4cadff;
+        color: white;
+      }
+      .dark .coded {
+        color: rgb(255, 192, 222);
+      }
+      .dark .coder-name {
+        color: rgba(249, 123, 182, 1);
+      }
+      .dark .learnMore {
+        color: rgb(255, 192, 222);
+        font-size: 20px;
+      }
+      .dark .learnMore:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <button class="theme-button">Change Theme</button>
+
+    <div class="container">
+      <h1>👩🏼‍🍳🥯Bake & Build with Love🤍💜</h1>
+
+      <h2>Where Flour Meets Fun & Learning Begins at Home</h2>
+
+      <p class="intro">
+        Join us in our kitchen or what we call our Creative Kitchen to
+        experiment, learn and make delicious baked treats🍪
+      </p>
+
+      <a href="https://en.wikipedia.org/wiki/Baking" target="_blank">
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/172/220/original/istockphoto-1390647712-612x612.jpg?1755187963"
+          alt="Baking with a Twist"
+          class="firstPicture"
+        />
+      </a>
+      <div class="image-gallery">
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/172/219/original/istockphoto-1185515984-612x612.jpg?1755187923"
+          alt=""
+        />
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/172/216/original/istockphoto-1172681503-612x612.jpg?1755187874"
+          alt=""
+        />
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/172/218/original/istockphoto-1339535819-612x612.jpg?1755187912"
+          alt=""
+        />
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/172/266/original/Screenshot_2025-08-15_090024.png?1755241250"
+          alt=""
+        />
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/172/265/original/Screenshot_2025-08-15_085818.png?1755241207"
+          alt=""
+        />
+      </div>
+
+      <p>
+        Baking is not just about making food; it's about creating memories,
+        learning new skills and having fun with family and friends. In our
+        kitchen, the flour flies and the creativity flows, whether we're
+        whipping up cupcakes or crafting colorful decorations. Our kitchen is
+        part bakery, part art studio and always full of laughter.
+      </p>
+      <p>
+        Join us as we explore the art of baking and hands-on crafting, share our
+        favorite recipes and DIY projects and learn together in a fun and
+        engaging way. From edible experiments to paper masterpieces, there's
+        always something new to discover. Let's get started on this delicious
+        and creative journey!
+      </p>
+      <p>
+        <a class="learnMore" href="https://bakeschool.com/" target="_blank">
+          Learn how to bake and explore recipes on BakeSchool
+        </a>
+      </p>
+      <button class="signUp"><b>👩🏼‍🎨Let’s Make Magic👩🏼‍🍳</b></button>
+    </div>
+    <footer>
+      <div class="coded">
+        CODED BY<span class="coder-name"> CAREY-ANN MEINIE</span>
+      </div>
+    </footer>
+
+    <script>
+      function signUp() {
+        let name = prompt("👋 Hi there! What's your first name?");
+        let question = prompt(
+          "🍪 Have you ever tried baking something fun or delicious?"
+        );
+        let email = prompt(
+          "📧 We'd love to stay in touch! What's your email address?"
+        );
+
+        if (question && question.toLowerCase() === "no") {
+          alert(
+            "Welcome to the Creative Kitchen, " +
+              name +
+              "! 🎉 Let's turn you into a baking superstar 👩🏼‍🍳👩🏼‍🎨"
+          );
+        } else if (question) {
+          alert(
+            "Welcome to the Creative Kitchen, " +
+              name +
+              "! We’ll be in touch with more delicious ideas 👩🏼‍🍳👩🏼‍🎨"
+          );
+        }
+      }
+
+      function changeTheme() {
+        let body = document.querySelector("body");
+        if (body.classList.contains("dark")) {
+          body.classList.remove("dark");
+        } else {
+          body.classList.add("dark");
+        }
+      }
+
+      let button = document.querySelector(".signUp");
+      button.addEventListener("click", signUp);
+
+      let themeButton = document.querySelector(".theme-button");
+      themeButton.addEventListener("click", changeTheme);
+    </script>
+  </body>
+</html>
